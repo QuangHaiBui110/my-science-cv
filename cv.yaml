@@ -1,121 +1,72 @@
-# sciencecv: your content and settings. Edit this file; leave template.typ alone.
-# name, site, email and phone are plain strings. Text elsewhere is Typst markup: *bold*, _italic_
-# and links work, and a literal $, # or @ needs a backslash (\$, \#, \@).
-# site, email and phone are optional: delete the line to leave it off the CV (the PDF may be public).
+# name and email are plain strings; other text is Typst markup.
+name: Quang Hai Bui
+site: https://www.linkedin.com/in/quang-hai-bui-2b2233187/
+email: haiquangbui110@gmail.com
+phone: "+33 7 53 39 00 73"
+affiliation: 'CentraleSupélec – Université Paris-Saclay \ #link("www.linkedin.com/in/quang-hai-bui")[LinkedIn: Quang Hai Bui]'
 
-name: Tuan Viet Nguyen
-site: https://drkangabu.netlify.app/
-email: your.name@example.com
-phone: "+61 400 000 000"
-affiliation: Agriculture Victoria Research
-
-# Author name as it prints in the reference list, e.g. "T. V. Nguyen". It is shown in bold.
-highlight_name: "T. V. Nguyen"
-
-# short: headings only. full: also show the bullets under each role.
 variant: full
-
-# Sections to show, in this order. Also available: summary, projects, funding, references.
-sections: [education, experience, publications, conferences, awards, skills]
+summary: Electrical engineer and Master's student in Energy at CentraleSupélec, with experience in industrial solar solutions, power system studies and deep learning for photovoltaic fault detection. Seeking internship, PhD and job opportunities in energy, renewable energy and thermal energy.
+sections: [summary, education, experience, projects, awards, skills, references]
 
 education:
-  - org: University of the Sunshine Coast
-    place: QLD, Australia
-    role: Doctor of Philosophy (PhD); Comparative Genomics
-    dates: Feb. 2016 – Aug. 2019
-  - org: Queensland University of Technology
-    place: QLD, Australia
-    role: Master of Applied Science (MAppSc); Molecular Genetics
-    dates: May 2013 – May 2015
-  - org: International University, Ho Chi Minh National University
-    place: HCMC, Vietnam
-    role: Bachelor of Science (BSc); Aquaculture Biotechnology
-    dates: 2008 – 2012
+  - org: CentraleSupélec – Université Paris-Saclay
+    place: Gif-sur-Yvette, France
+    role: Master in Energy (EQF level 7)
+    dates: Sep. 2026 – Present
+  - org: Hanoi University of Science and Technology
+    place: Hanoi, Vietnam
+    role: Engineer's Degree in Electrical Engineering
+    dates: Sep. 2024 – Jun. 2026
+    bullets:
+      - "CPA: 3.41/4.0"
+  - org: Hanoi University of Science and Technology
+    place: Hanoi, Vietnam
+    role: Bachelor of Electrical Engineering
+    dates: Oct. 2020 – Oct. 2024
+    bullets:
+      - "GPA: 3.47 (top 10% of the department)"
 
 experience:
-  - org: Agriculture Victoria Research
-    place: VIC, Australia
-    role: Research Scientist in Computational Biology
-    dates: Apr. 2020 – Now
+  - org: Huawei Technologies (Vietnam) Co., Ltd
+    place: Hanoi, Vietnam
+    role: Industrial Solar Energy Sales Engineer
+    dates: Nov. 2024 – Jul. 2026
     bullets:
-      - Application of long-read sequencing (Oxford Nanopore) in dairy cattle
-      - Reproducible, scalable pipelines for genomics data (genotyping, phasing, imputation, GWAS, RNAseq)
-      - Maintaining coding and data integrity; troubleshooting and bug-fixing pipelines
-      - Supporting researchers and PhD students with dry-lab tasks
-      - Data processing, analysis, figures and reports for project stakeholders
-  - org: University of the Sunshine Coast
-    place: QLD, Australia
-    role: Postdoctoral Researcher
-    dates: Aug. 2019 – Dec. 2019
+      - Designed product solutions and prepared bidding configurations to meet customer requirements
+      - Developed and maintained customer relationships, and optimized solutions using market analysis and feedback
+      - Managed end-to-end sales projects and coordinated cross-functional resources
+      - Prepared technical documents, bidding materials and implementation reports
+  - org: Intelligent Energy Solutions and Construction Co., Ltd
+    place: Hanoi, Vietnam
+    role: Electrical Systems Engineer Intern
+    dates: Oct. 2023 – Jan. 2024
     bullets:
-      - RNA-seq studies in crustacean research
-      - Scientific consultation for next-generation sequencing experiments
-  - org: University of the Sunshine Coast
-    place: QLD, Australia
-    role: Research Assistant | Teaching Assistant
-    dates: Aug. 2015 – Aug. 2019
-    bullets:
-      - Co-taught undergraduate courses
-      - Assisted researchers with bioinformatics tasks
-  - org: Queensland University of Technology
-    place: QLD, Australia
-    role: Research Assistant | Teaching Assistant
-    dates: Feb. 2014 – Jul. 2015
-  - org: International University, Ho Chi Minh National University
-    place: HCMC, Vietnam
-    role: Research Assistant
-    dates: Feb. 2012 – Mar. 2013
-
-conferences:
-  - name: Australasian Genomic Technologies Association (AGTA 2025)
-    place: Sydney, Australia
-    date: Oct 2025
-    role: Invited Speaker
-  - name: AAABG 2025
-    place: Queenstown, New Zealand
-    date: Jun 2025
-    role: Invited Speaker
-  - name: Plant and Animal Genome conference (PAG 2025)
-    place: San Diego, USA
-    date: Jan 2025
-    role: Invited Speaker
-  - name: XXIIIrd International Congress of Genetics (ICG 2023)
-    place: Melbourne, Australia
-    date: Jul 2023
-    role: Poster
-  - name: Plant and Animal Genome conference (PAG 2023)
-    place: San Diego, USA
-    date: Jan 2023
-    role: Invited Presenter
-  - name: Introduction to RNA-sequencing
-    place: Ho Chi Minh City, Vietnam
-    date: Mar 2019
-    role: Course coordinator
-
-awards:
-  - 3 Minute Thesis winner, USC School of Science and Engineering, 2019
-  - Best HDR presentation, USC Faculty of Science, Health, Education and Engineering Research Day, 2016
-  - University of the Sunshine Coast International Research Scholarship (USCIRS), 2016
-
-skills:
-  - label: Molecular biology
-    text: DNA/RNA/protein extraction, PCR, qRT-PCR, next-generation sequencing (WGS, RNAseq)
-  - label: Bioinformatics
-    text: QC, assembly, mapping, variant analysis, differential expression, imputation, GWAS
-  - label: Coding
-    text: Unix shell, R, Python, RMarkdown, Nextflow, Git, Docker
-
-# Optional sections (switch on by adding them to `sections` above):
-summary: Computational biologist working on livestock genomics, with a focus on long-read sequencing and reproducible pipelines. Experienced in supporting researchers and students with data analysis.
+      - Performed load flow, short-circuit, transient stability and voltage stability studies
+      - Developed and validated PSS®E models of inverter-based resources, synchronous generators and composite loads
 
 projects:
-  - Empirical testing of imputation accuracy in crossbreed bovine species
-  - Discovery of structural variants in bovine species using long-read sequencing
+  - '*Solar panel fault detection using infrared thermal imaging* (Jan. – Jun. 2024). Used TensorFlow and Keras to compare an L-CNN with a fine-tuned EfficientNetV2B3 on the public InfraredSolarModules dataset (20,000 infrared images; Raptor Maps, ICLR 2020 workshop). The fine-tuned model reached *90% accuracy*, 94% precision, 84% recall and 89% F1-score on the test set, against 84.3% accuracy for the L-CNN. #link("https://drive.google.com/drive/folders/1EZZiTcrfrWOAcI-yQMzsgFYpjMPLdJ9X?usp=sharing")[Project files]'
+  - '*Short-term photovoltaic power generation forecast utilizing a hybrid multi-kernel-size CNN and Transformer*, Student Forum 2023: Frontiers in Sustainability (Oct. – Dec. 2023).'
 
-funding:
-  - funder: Example National Science Foundation
-    title: Example grant title
-    role: Co-PI
-    value: 55,000 AUD
+awards:
+  - Bronze Award, Student Forum 2023 (Frontiers in Sustainability), Dec. 2023
+  - Toshiba Scholarship for Excellent Students, 2023
+  - HUST Scholarship for Excellent Academic Performance (awarded twice), 2020 – 2024
 
-references: Available on request.
+skills:
+  - label: Programming and tools
+    text: Python, TensorFlow, Keras, MATLAB/Simulink, PSS®E, Microsoft Office
+  - label: Professional skills
+    text: Problem analysis and solving, leadership
+  - label: Certificate
+    text: '#link("https://www.credential.net/bdab9ee0-cd4e-40ee-a8c8-df4aec113c68")[TensorFlow Developer Certificate] (Oct. 2024 – Oct. 2027)'
+  - label: Languages
+    text: "Vietnamese (native); English (listening and reading C1; writing and speaking B2)"
+  - label: Volunteering
+    text: Electrical Engineering student volunteer team, 2021 – 2023
+
+references: |
+  *Assoc. Prof. Nguyen Duc Tuyen*, Program Director, Power System and Renewable Energy, SEEE, HUST, tuyen.nguyenduc\@hust.edu.vn
+
+  *Dr. Tran Thanh Son*, Lecturer, SEEE, HUST, son.tranthanh\@hust.edu.vn
